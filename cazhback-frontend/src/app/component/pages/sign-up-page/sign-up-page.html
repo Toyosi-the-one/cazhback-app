@@ -1,0 +1,25 @@
+<main class="flex lg:flex-row min-h-screen w-full justify-between">
+  <!-- LEFT (form) -->
+  <section class="basis-[60%] flex items-center justify-center">
+    <div
+      class="size-full max-w-93.25 max-h-174 flex flex-col gap-15.5 scale-80 2xl:scale-150 3xl:scale-200 transition-transform duration-1000 ease-in-out"
+    >
+      <header class="font-header flex flex-col gap-3">
+        <p class="font-extrabold text-lg leading-8.5 sm:text-3xl sm:leading-10.5">
+          Welcomes to our Cazhback. <br />Sign Up to getting started.
+        </p>
+        <p class="text-[#8181A5] text-sm sm:text-base">Enter your details to proceed further</p>
+      </header>
+      <div>
+        <app-sign-in-form />
+      </div>
+    </div>
+  </section>
+
+  <!-- RIGHT (image) -->
+  <section
+    class="basis[45%] bg-linear-to-b from-[#5E81F4] to-[#1B51E5] flex items-center justify-center"
+  >
+    <img src="signinpage.hero.svg" class="w-full max-w-lg lg:max-w-full max-h-1800 h-full" alt="" />
+  </section>
+</main>
